@@ -57,5 +57,21 @@ Use ```brew services``` to launch at login.
 [安装教程](http://www.cnplugins.com/zhuanti/newinstall.html)
 注意要提前在Extension界面打开Developer Mode
 3. 配置SwitchyOmega
-![config](@attachment https://github.com/GetALittleRough/pic/blob/master/addAutoSwitch.jpg)
-![image](@attachment/https://github.com/GetALittleRough/pic/blob/master/addAutoSwitch.jpg)
+首先创建配置
+![Create Profile](https://github.com/GetALittleRough/pic/blob/master/createProfile.jpg)
+对该配置进行设置
+<p align="center">
+  <img src="https://github.com/GetALittleRough/pic/blob/master/setupProxy.jpg" width="100%">
+</p>
+添加自动代理，功能为仅仅绕过大陆不能访问的网址
+<p align="center">
+  <img src="https://github.com/GetALittleRough/pic/blob/master/addAutoSwitch.jpg" width="100%">
+</p>
+添加好进行配置：
+![Configure auto profile](https://github.com/GetALittleRough/pic/blob/master/configureAutoProfile.jpg)
+图中出现的Url：
+```
+https://github.com/gfwlist/gfwlist/blob/master/gfwlist.txt
+```
+最后在浏览器中选择这个auto profile
+![Choose auto profile](https://github.com/GetALittleRough/pic/blob/master/config.jpg)
